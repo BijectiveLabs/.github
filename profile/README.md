@@ -22,7 +22,7 @@ A world where independent traders and quantitative teams own their entire tradin
 
 ## Our mission
 
-To build and maintain an ecosystem of free, permissively licensed trading tools with zero vendor lock-in. By engineering core layers like deterministic replay, open data formats, and fail-closed risk gates, we ensure risk protection is never behind a paywall, our software stays open-source, and your strategies, keys, and data remain yours forever.
+To build and maintain an ecosystem of free, permissively licensed trading platform with zero vendor lock-in. By engineering core layers like deterministic replay, open data formats, and fail-closed risk gates, we ensure risk protection is never behind a paywall, our software stays open-source, and your strategies, keys, and data remain yours forever.
 
 That describes how we engineer, not an outcome we promise. We do not control markets, exchanges or
 strategies, and we do not guarantee results.
