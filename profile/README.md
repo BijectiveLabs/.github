@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://www.bijectivelabs.dev"><img src="https://raw.githubusercontent.com/BijectiveLabs/.github/main/profile/bijectivelabs_banner.png" alt="Bijective"></a>
+  <a href="https://www.bijectivelabs.dev"><img src="https://raw.githubusercontent.com/BijectiveLabs/.github/main/profile/bijectivelabs_banner.svg" alt="Bijective"></a>
 </p>
 
 <p align="center"><em>You bring the strategy. We build everything it runs on.</em></p>
