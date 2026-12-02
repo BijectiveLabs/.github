@@ -53,11 +53,11 @@ MIT license.
 **Research**<br>
 Strategy studies, market findings and failure analysis from our research work, published for
 education.<br>
-[bijectivelabs.dev/insights](https://www.bijectivelabs.dev/insights)
+[bijectivelabs.dev/blog](https://www.bijectivelabs.dev/blog)
 
 ## Links
 
 - Website: [bijectivelabs.dev](https://www.bijectivelabs.dev)
 - About: [bijectivelabs.dev/about](https://www.bijectivelabs.dev/about)
-- Docs: [docs.bijectivelabs.dev](https://docs.bijectivelabs.dev)
+- Docs : [docs.bijectivelabs.dev](https://docs.bijectivelabs.dev)
 - Contact: [bijectivelabs.dev/contact](https://www.bijectivelabs.dev/contact)
