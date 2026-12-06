@@ -37,15 +37,12 @@ strategies, and we do not guarantee results.
 ## What we build
 
 **Bijective Platform**<br>
-The self-hosted operating platform for multi-market, multi-asset trading: market data, execution,
-risk, portfolio control and an operator console in one system. The venue and adapter model is
-separate from the core, so support can extend across asset classes as integrations mature. Its
-core will be open source. In active development, with early access by invitation.<br>
-[bijectivelabs.dev/bijective](https://www.bijectivelabs.dev/bijective)
+The self-hosted, open-source trading platform for multi-market, multi-asset trading: market data, execution, risk, portfolio control and an operator console in one Rust system. Apache-2.0 license, version 0.1.3, across crypto spot and perpetuals (Bybit, Hyperliquid), US equities (Alpaca), and prediction markets (Polymarket).<br>
+[github.com/BijectiveLabs/bijective](https://github.com/BijectiveLabs/bijective) · [docs.bijectivelabs.dev/bijective](https://docs.bijectivelabs.dev/bijective/) · [bijectivelabs.dev/bijective](https://www.bijectivelabs.dev/bijective)
 
 **TRA**<br>
-Open-source autonomous trading agents for supported markets. Language models propose a trade;
-fixed, tested rules compute every figure, size the position and decide whether an order goes out.
+Open-source autonomous trading agents for supported markets. Language models propose a trade,
+while fixed, tested rules compute every figure, size the position and decide whether an order goes out.
 MIT license.
 `pip install bitra`, then `tra`.<br>
 [github.com/BijectiveLabs/bitra](https://github.com/BijectiveLabs/bitra)
@@ -53,11 +50,13 @@ MIT license.
 **Research**<br>
 Strategy studies, market findings and failure analysis from our research work, published for
 education.<br>
-[bijectivelabs.dev/blog](https://www.bijectivelabs.dev/blog)
+[bijectivelabs.dev/blog](https://bijectivelabs.dev/blog)
 
 ## Links
 
 - Website: [bijectivelabs.dev](https://www.bijectivelabs.dev)
-- About: [bijectivelabs.dev/about](https://www.bijectivelabs.dev/about)
-- Docs : [docs.bijectivelabs.dev](https://docs.bijectivelabs.dev)
-- Contact: [bijectivelabs.dev/contact](https://www.bijectivelabs.dev/contact)
+- Bijective Platform: [github.com/BijectiveLabs/bijective](https://github.com/BijectiveLabs/bijective)
+- Bijective Docs: [docs.bijectivelabs.dev/bijective](https://docs.bijectivelabs.dev/bijective/)
+- Bitra (TRA): [github.com/BijectiveLabs/bitra](https://github.com/BijectiveLabs/bitra)
+- About: [bijectivelabs.dev/about](https://bijectivelabs.dev/about)
+- Contact: [bijectivelabs.dev/contact](https://bijectivelabs.dev/contact)
