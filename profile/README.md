@@ -50,7 +50,7 @@ MIT license.
 **Research**<br>
 Strategy studies, market findings and failure analysis from our research work, published for
 education.<br>
-[bijectivelabs.dev/blog](https://bijectivelabs.dev/blog)
+[bijectivelabs.dev/blog/research](https://bijectivelabs.dev/blog/research)
 
 ## Links
 
@@ -58,5 +58,6 @@ education.<br>
 - Bijective Platform: [github.com/BijectiveLabs/bijective](https://github.com/BijectiveLabs/bijective)
 - Bijective Docs: [docs.bijectivelabs.dev/bijective](https://docs.bijectivelabs.dev/bijective/)
 - Bitra (TRA): [github.com/BijectiveLabs/bitra](https://github.com/BijectiveLabs/bitra)
+- Blog: [bijectivelabs.dev/blog](https://bijectivelabs.dev/blog)
 - About: [bijectivelabs.dev/about](https://bijectivelabs.dev/about)
 - Contact: [bijectivelabs.dev/contact](https://bijectivelabs.dev/contact)
